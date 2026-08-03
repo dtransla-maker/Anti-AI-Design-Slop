@@ -8,6 +8,8 @@ Most AI-generated design fails in the same way: it looks polished, but it says n
 
 This repo gives you a practical checklist, scoring model, and prompt pack for rejecting generic AI-generated visuals before they reach your website, deck, or LinkedIn feed.
 
+If this helps you improve AI-generated visuals, please consider starring the repo so others can find it.
+
 ## Use this in 5 minutes
 
 1. Open [`STARTER-PACK.md`](STARTER-PACK.md).
